@@ -1,4 +1,4 @@
-# 💫 About Me:
+# 💫 About Me: Samuel Fadairo
 💻 Mobile Developer | Web Developer | UI/UX Designer | Software Developer<br><br>📱 Building cross platform mobile applications with Flutter<br><br>🌐 Developing modern web applications with Next.js<br><br>🎨 Designing intuitive user experiences with Figma<br><br>⚡ Passionate about clean code, scalable architecture, and user centered products<br><br>🌱 Currently learning advanced Flutter, Next.js, cloud technologies, AI, and software architecture<br><br>🚀 Always building, learning, and creating impactful digital solutions
 
 
